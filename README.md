@@ -1,0 +1,1 @@
+# docs-gsc-domain-verification-guide.md
