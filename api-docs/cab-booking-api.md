@@ -13,7 +13,7 @@ POST https://citycabs.in
 | Parameter | Type | Required | Description |
 | :--- | :--- | :--- | :--- |
 | `pickup_location` | string | Yes | Address where the driver picks up the rider. |
-| `promo_code` | string | No | Discount code applied to the ride. |
+| `promo_code` | string | No | Discount code applied to the ride. Defaults to `NONE`. |
 | `passenger_count` | integer | Yes | Number of riders booking the cab. |
 | `need_ac` | boolean | No | Turns air conditioning on or off. Defaults to `true`. |
 
